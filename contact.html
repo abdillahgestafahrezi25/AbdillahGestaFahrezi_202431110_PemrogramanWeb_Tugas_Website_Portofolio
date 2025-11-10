@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kontak - Abdillah Gesta Fahrezi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/>
+  <meta name="description" content="Hubungi Abdillah Gesta Fahrezi untuk konsultasi teknologi.">
+</head>
+<body data-page="contact">
+  <div class="bg-layer"></div>
+  <div class="bg-grid"></div>
+
+  <header>
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div class="title">Kontak</div>
+      </div>
+      <nav aria-label="Navigasi utama">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="portofolio.html">Portofolio</a></li>
+          <li><a class="active" href="contact.html">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2 class="center">Form Konsultasi Teknologi</h2>
+      <form onsubmit="event.preventDefault(); alert('Terima kasih! Pesan kamu sudah terkirim.');">
+        <label for="nama">Nama</label>
+        <input id="nama" type="text" placeholder="Nama lengkap" required>
+
+        <label for="email">Email</label>
+        <input id="email" type="email" placeholder="email@contoh.com" required>
+
+        <label for="topik">Topik Konsultasi</label>
+        <select id="topik" required>
+          <option value="">-- Pilih topik --</option>
+          <option>Desain Web</option>
+          <option>Pengembangan Aplikasi</option>
+          <option>Optimasi SEO</option>
+          <option>UI/UX Design</option>
+        </select>
+
+        <label for="pesan">Deskripsi / Pesan</label>
+        <textarea id="pesan" rows="5" placeholder="Ceritakan kebutuhanmu..." required></textarea>
+
+        <label class="checkbox">
+          <input type="checkbox" required> Saya setuju dengan ketentuan
+        </label>
+
+        <button type="submit">Kirim Pesan</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Info Kontak</h2>
+      <p>Email: <a href="mailto:abdillah@example.com">abdillah@example.com</a></p>
+      <p>Instagram: <a href="#" aria-disabled="true">@abdillah</a></p>
+    </section>
+
+    <div class="wave" aria-hidden="true"></div>
+  </main>
+
+  <footer>
+    <div class="container">
+      © 2025 • Dibuat oleh Abdillah Gesta Fahrezi • <a href="https://itpln.ac.id" target="_blank" rel="noopener">IT PLN</a>
+    </div>
+  </footer>
+</body>
+</html>
